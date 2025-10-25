@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arm Apps - Գաղտնիության Քաղաքականություն և Պայմաններ</title>
+    <style>
+        /* CSS Կոդը կլինի այստեղ */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #333;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            margin-top: 20px;
+        }
+        .language-selector {
+            margin-bottom: 20px;
+            text-align: right;
+        }
+        .language-selector button {
+            padding: 8px 15px;
+            margin-left: 5px;
+            cursor: pointer;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+            border-radius: 4px;
+        }
+        .language-selector button.active {
+            background-color: #007bff;
+            color: white;
+            border-color: #007bff;
+        }
+        .content {
+            display: none; /* Թաքցնել բոլոր լեզուների բովանդակությունը սկզբում */
+        }
+        .content.active {
+            display: block; /* Ցուցադրել միայն ընտրված լեզուն */
+        }
+        .policy-section h3 {
+            color: #555;
+            margin-top: 15px;
+        }
+        /* Մեդիա հարցումներ փոքր էկրանների համար */
+        @media (max-width: 600px) {
+            .container {
+                margin: 10px;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="language-selector">
+        <button id="lang-hy" onclick="showLang('hy')" class="active">Հայերեն</button>
+        <button id="lang-ru" onclick="showLang('ru')">Русский</button>
+        <button id="lang-en" onclick="showLang('en')">English</button>
+    </div>
+
+    <div id="content-hy" class="content active">
+        <h1>"Arm Apps" - Գաղտնիության Քաղաքականություն և Օգտագործման Պայմաններ</h1>
+
+        <h2>Գաղտնիության Քաղաքականություն</h2>
+        <div class="policy-section">
+            <h3>1. Տեղեկատվության Հավաքագրում և Օգտագործում</h3>
+            <p><strong>"Arm Apps"</strong> հավելվածն աշխատում է հնարավորինս քիչ անձնական տվյալներ հավաքագրելու սկզբունքով: Մենք կարող ենք հավաքագրել և օգտագործել...</p>
+            <ul>
+                <li>Օգտագործման Տվյալներ (օրինակ՝ հավելվածի գործարկման ժամանակը, օգտագործված ֆունկցիաները)՝ ծառայությունը բարելավելու նպատակով:</li>
+                <li>Սարքի Տվյալներ (օրինակ՝ սարքի մոդելը, ՕՀ-ի տարբերակը)՝ համատեղելիությունն ապահովելու համար:</li>
+                </ul>
+
+            <h3>2. Երրորդ Կողմի Ծառայություններ</h3>
+            <p>Մենք կարող ենք օգտագործել երրորդ կողմի ծառայություններ (օրինակ՝ Google Analytics, Firebase), որոնք կարող են հավաքագրել Ձեր տվյալները՝ իրենց Գաղտնիության Քաղաքականության համաձայն:</p>
+
+            <h3>3. Անվտանգություն</h3>
+            <p>Ձեր անձնական տվյալների անվտանգությունը կարևոր է մեզ համար, սակայն հիշեցնում ենք, որ ինտերնետով փոխանցման կամ էլեկտրոնային պահպանման ոչ մի մեթոդ 100% անվտանգ չէ:</p>
+            </div>
+
+        <h2>Օգտագործման Պայմաններ</h2>
+        <div class="policy-section">
+            <h3>1. Ընդունում</h3>
+            <p>Հավելվածից օգտվելով՝ Դուք համաձայնում եք սույն Օգտագործման Պայմաններին:</p>
+            <h3>2. Լիցենզիա</h3>
+            <p>Մենք Ձեզ տալիս ենք անվճար, չփոխանցվող լիցենզիա՝ հավելվածն անձնական նպատակներով օգտագործելու համար:</p>
+            <h3>3. Սահմանափակումներ</h3>
+            <p>Դուք չեք կարող... (օրինակ՝ պատճենել, ձևափոխել, վաճառել հավելվածը)</p>
+            </div>
+        <p><strong>Կապ մեզ հետ.</strong> Եթե ունեք հարցեր, կարող եք կապվել մեզ հետ՝ [Ձեր Էլ. Փոստը] հասցեով:</p>
+        <p><strong>Թարմացման Ամսաթիվը՝</strong> Հոկտեմբեր 25, 2025 թ.</p>
+    </div>
+
+    <div id="content-ru" class="content">
+        <h1>"Arm Apps" - Политика Конфиденциальности и Условия Использования</h1>
+
+        <h2>Политика Конфиденциальности</h2>
+        <div class="policy-section">
+            <h3>1. Сбор и Использование Информации</h3>
+            <p>Приложение <strong>"Arm Apps"</strong> стремится собирать минимально необходимое количество персональных данных. Мы можем собирать и использовать...</p>
+            <ul>
+                <li>Данные об использовании (например, время запуска приложения, используемые функции) для улучшения нашего сервиса.</li>
+                <li>Данные об устройстве (например, модель устройства, версия ОС) для обеспечения совместимости.</li>
+                </ul>
+            
+            <h3>2. Сторонние Сервисы</h3>
+            <p>Мы можем использовать сторонние сервисы (например, Google Analytics, Firebase), которые могут собирать Ваши данные в соответствии с их Политикой Конфиденциальности.</p>
+            
+            <h3>3. Безопасность</h3>
+            <p>Безопасность Ваших персональных данных важна для нас, но помните, что ни один метод передачи данных через Интернет или электронного хранения не является 100% безопасным.</p>
+            </div>
+
+        <h2>Условия Использования</h2>
+        <div class="policy-section">
+            <h3>1. Принятие</h3>
+            <p>Используя приложение, Вы соглашаетесь с настоящими Условиями Использования.</p>
+            <h3>2. Лицензия</h3>
+            <p>Мы предоставляем Вам бесплатную, непередаваемую лицензию на использование приложения в личных целях.</p>
+            <h3>3. Ограничения</h3>
+            <p>Вы не можете... (например, копировать, модифицировать, продавать приложение)</p>
+            </div>
+        <p><strong>Связь с нами:</strong> Если у вас есть вопросы, вы можете связаться с нами по адресу: [Ваш Email].</p>
+        <p><strong>Дата обновления:</strong> 25 октября 2025 г.</p>
+    </div>
+
+    <div id="content-en" class="content">
+        <h1>"Arm Apps" - Privacy Policy and Terms and Conditions</h1>
+
+        <h2>Privacy Policy</h2>
+        <div class="policy-section">
+            <h3>1. Information Collection and Use</h3>
+            <p>The <strong>"Arm Apps"</strong> application operates on the principle of collecting the least possible personal data. We may collect and use...</p>
+            <ul>
+                <li>Usage Data (e.g., app launch time, functions used) for the purpose of improving our service.</li>
+                <li>Device Data (e.g., device model, OS version) to ensure compatibility.</li>
+                </ul>
+            
+            <h3>2. Third-Party Services</h3>
+            <p>We may use third-party services (e.g., Google Analytics, Firebase) that may collect your data according to their own Privacy Policies.</p>
+            
+            <h3>3. Security</h3>
+            <p>The security of your personal data is important to us, but remember that no method of transmission over the Internet or electronic storage is 100% secure.</p>
+            </div>
+
+        <h2>Terms and Conditions</h2>
+        <div class="policy-section">
+            <h3>1. Acceptance</h3>
+            <p>By using the application, you agree to these Terms and Conditions.</p>
+            <h3>2. License</h3>
+            <p>We grant you a free, non-transferable license to use the application for personal purposes.</p>
+            <h3>3. Restrictions</h3>
+            <p>You may not... (e.g., copy, modify, sell the application)</p>
+            </div>
+        <p><strong>Contact Us:</strong> If you have any questions, you can contact us at: [Your Email Address].</p>
+        <p><strong>Last Updated:</strong> October 25, 2025</p>
+    </div>
+
+</div>
+
+<script>
+    // JavaScript ֆունկցիա լեզուն փոխելու համար
+    function showLang(lang) {
+        // Թաքցնել բոլոր բովանդակությունները
+        document.querySelectorAll('.content').forEach(el => {
+            el.classList.remove('active');
+        });
+
+        // Ցուցադրել ընտրված լեզվի բովանդակությունը
+        document.getElementById('content-' + lang).classList.add('active');
+
+        // Թարմացնել կոճակների ակտիվ կարգավիճակը
+        document.querySelectorAll('.language-selector button').forEach(btn => {
+            btn.classList.remove('active');
+        });
+        document.getElementById('lang-' + lang).classList.add('active');
+        
+        // Թարմացնել HTML էջի լեզուն
+        document.documentElement.lang = lang;
+        
+        // Թարմացնել էջի վերնագիրը (Title)
+        let title = "Arm Apps - ";
+        if (lang === 'hy') {
+            title += "Գաղտնիության Քաղաքականություն և Պայմաններ";
+        } else if (lang === 'ru') {
+            title += "Политика Конфиденциальности и Условия Использования";
+        } else if (lang === 'en') {
+            title += "Privacy Policy and Terms and Conditions";
+        }
+        document.title = title;
+    }
+
+    // Բեռնելիս ապահովել, որ միայն հայերենն է ցուցադրվում
+    document.addEventListener('DOMContentLoaded', () => {
+        showLang('hy');
+    });
+</script>
+
+</body>
+</html>
